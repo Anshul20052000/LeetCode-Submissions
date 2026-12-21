@@ -1,7 +1,3 @@
-from pathlib import Path
-
-readme = """<div align="center">
-
 # ⚡ LeetCode Submissions
 
 ### One problem at a time. One step closer to mastery.
@@ -11,8 +7,6 @@ A growing collection of my LeetCode solutions, coding patterns, and problem-solv
 [![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/Anshul20052000/LeetCode-Submissions)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Practice-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
 [![Language](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-
-</div>
 
 ---
 
@@ -76,13 +70,4 @@ This repository is continuously updated as I solve more problems. I keep the sol
 
 ---
 
-<div align="center">
-
 **Consistency beats intensity. Keep solving. Keep learning. 🚀**
-
-</div>
-"""
-
-p = Path("/mnt/data/README.md")
-p.write_text(readme, encoding="utf-8")
-print(f"Created catchy root README: {p}")
