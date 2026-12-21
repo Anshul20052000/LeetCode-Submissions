@@ -66,7 +66,7 @@ This repository is continuously updated as I solve more problems. I keep the sol
 ## 🔗 Connect
 
 - **GitHub:** [@Anshul20052000](https://github.com/Anshul20052000)
-- **LeetCode:** [Add your LeetCode profile URL](https://leetcode.com/)
+- **LeetCode:** [Add your LeetCode profile URL](https://leetcode.com/u/Anshul_Verma/)
 
 ---
 
